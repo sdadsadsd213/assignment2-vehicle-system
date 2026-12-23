@@ -1,0 +1,31 @@
+=== VEHICLE MANAGEMENT SYSTEM ===
+
+Car Toyota: engine started.
+Brand: Toyota | Year: 2022
+Doors: 4 | Fuel: Petrol
+Car Toyota: engine stopped.
+Driver: Arman Sadykov | License: DL-1001
+
+Motorcycle Honda: engine started.
+Brand: Honda | Year: 2021
+Sidecar: No
+Motorcycle Honda: engine stopped.
+Driver: Arman Sadykov | License: DL-1001
+
+Truck Volvo: diesel engine started.
+Brand: Volvo | Year: 2023
+Capacity: 18.5 tonnes | Axles: 3
+Truck Volvo: diesel engine stopped.
+Driver: Dana Karimova | License: DL-1002
+
+Electric car Hyundai: electric motor activated.
+Brand: Hyundai | Year: 2024
+Doors: 4 | Fuel: Electric
+Battery: 77.4 kWh
+Electric car Hyundai: electric motor deactivated.
+Driver: Arman Sadykov | License: DL-1001
+
+=== ASSOCIATION CHECK ===
+Car and motorcycle share a driver: true
+Truck has a separate driver: true
+Vehicles processed: 4

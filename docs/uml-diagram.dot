@@ -1,0 +1,18 @@
+digraph UML {
+  graph [rankdir=BT, bgcolor="white", pad=0.25, nodesep=0.48, ranksep=0.68, fontname="Arial", label="Vehicle Management System | UML class diagram", labelloc=t, fontsize=19];
+  node [shape=record, style=filled, fillcolor="#f5f8fb", color="#34536e", fontname="Arial", fontsize=11, margin="0.16,0.10"];
+  edge [color="#34536e", fontname="Arial", fontsize=10, arrowsize=0.9];
+  Vehicle [label="{«abstract» Vehicle|# brand: String\l- year: int\l- driver: Driver\l|+ Vehicle(brand, year)\l+ startEngine(): void (abstract)\l+ stopEngine(): void (abstract)\l+ displayInfo(): void\l+ getYear(): int\l+ assignDriver(driver): void\l+ assignDriver(name, license): void\l~ getDriver(): Driver\l+ displayDriverInfo(): void\l}"];
+  Car [label="{Car|- doors: int\l- fuelType: String\l|+ Car(brand, year, doors, fuelType)\l+ startEngine(): void\l+ stopEngine(): void\l+ displayInfo(): void\l}"];
+  Motorcycle [label="{Motorcycle|- hasSidecar: boolean\l|+ Motorcycle(brand, year, hasSidecar)\l+ startEngine(): void\l+ stopEngine(): void\l+ displayInfo(): void\l}"];
+  Truck [label="{Truck|- capacity: double\l- numAxles: int\l|+ Truck(brand, year, capacity, numAxles)\l+ startEngine(): void\l+ stopEngine(): void\l+ displayInfo(): void\l}"];
+  ElectricCar [label="{ElectricCar|- batteryCapacity: double\l|+ ElectricCar(brand, year, doors, batteryCapacity)\l+ startEngine(): void\l+ stopEngine(): void\l+ displayInfo(): void\l}"];
+  Driver [label="{Driver|- name: String\l- licenseNumber: String\l|+ Driver(name, licenseNumber)\l+ displayDriverInfo(): void\l}"];
+  Main [label="{Main|+ main(args: String[]): void\l}"];
+  Car -> Vehicle [arrowhead=empty];
+  Motorcycle -> Vehicle [arrowhead=empty];
+  Truck -> Vehicle [arrowhead=empty];
+  ElectricCar -> Car [arrowhead=empty];
+  Vehicle -> Driver [dir=both, arrowtail=odiamond, arrowhead=none, label="  assigned driver\n(shared or dedicated)", taillabel="0..*", headlabel="0..1"];
+  Main -> Vehicle [style=dashed, arrowhead=open, label="uses Vehicle[]"];
+}
