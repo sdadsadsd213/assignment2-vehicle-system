@@ -13,6 +13,6 @@ digraph UML {
   Motorcycle -> Vehicle [arrowhead=empty];
   Truck -> Vehicle [arrowhead=empty];
   ElectricCar -> Car [arrowhead=empty];
-  Vehicle -> Driver [dir=both, arrowtail=odiamond, arrowhead=none, label="  assigned driver\n(shared or dedicated)", taillabel="0..*", headlabel="0..1"];
+  Vehicle -> Driver [dir=both, arrowtail=odiamond, arrowhead=none, label="  assigned driver\n(shared or dedicated)", taillabel="0..*", headlabel="0..1", labeldistance=2.0, labelangle=35];
   Main -> Vehicle [style=dashed, arrowhead=open, label="uses Vehicle[]"];
 }
